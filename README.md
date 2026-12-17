@@ -2,11 +2,11 @@
 
 # The Funniest Three-Word Production Outage Alert
 
-> Backup Was Imaginary (restore party cancelled)
+> Backups Are Decorative (restore party cancelled)
 
 ## Why it wins
 
-Three exact alert words, then a brief parenthetical that turns a restore failure into a cancelled party — specific production trouble, not a recycled DNS or Friday-deploy meme.
+Re-reading the judge criteria (exactly three words first, then sharpest laugh, brief production-specific reason, shareability), the revision moves to present-tense banner voice — "Backups Are Decorative" reads like a live status alert — and "decorative" is a fresher, more visual insult than "imaginary": the backups existed, they just never did anything. The parenthetical stays four words and lands the second beat without explaining the joke.
 
 ## How to run
 

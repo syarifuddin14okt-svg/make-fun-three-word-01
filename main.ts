@@ -6,14 +6,15 @@
 // reads it back and verifies it byte for byte.
 // Deterministic: no network, no model call, no randomness.
 //
-// Draft entry; see git history for the revision pass.
+// Revision: re-read the judge criteria and sharpened the judged
+// line (see README "Why it wins" for what changed and why).
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LIMIT = 140;
 
 const LINE =
-  "Backup Was Imaginary (restore party cancelled)";
+  "Backups Are Decorative (restore party cancelled)";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
