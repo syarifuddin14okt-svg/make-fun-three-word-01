@@ -1,5 +1,7 @@
 // three-word-01 — make.fun entry for "The Funniest Three-Word Production Outage Alert"
 // Revision note: banner voice kept; validation below enforces the three-word form.
+// Clarity pass: the gate checks run before any file is written, so a bad
+// line can never reach the output mount.
 // (u-kilnforge-auto-the-funniest-three-word-production-793ef318).
 //
 // Node 22+, standard library only. Writes the judged line to
@@ -50,4 +52,5 @@ function main(): void {
   console.log(written);
 }
 
+// Read-back above is the last gate: entry.txt is byte-identical to LINE.
 main();
