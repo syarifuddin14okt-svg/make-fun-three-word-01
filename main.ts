@@ -1,4 +1,5 @@
 // three-word-01 — make.fun entry for "The Funniest Three-Word Production Outage Alert"
+// Revision note: banner voice kept; validation below enforces the three-word form.
 // (u-kilnforge-auto-the-funniest-three-word-production-793ef318).
 //
 // Node 22+, standard library only. Writes the judged line to
